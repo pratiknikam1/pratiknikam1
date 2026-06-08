@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi there 👋, I'm Pratik Nikam
 
-<!--
-**pratiknikam1/pratiknikam1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Graduate
 
-Here are some ideas to get you started:
+💻 Aspiring Data Analyst | Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Passionate about Data Analytics, Machine Learning, and Problem Solving
+
+🌱 Currently Learning:
+- Data Analytics
+- Power BI
+- SQL
+- Advanced Python
+
+🚀 Projects:
+- Cryptocurrency Price Analysis
+- Student Performance Prediction using Machine Learning
+- Supply Chain Management Optimization System (In Progress)
+
+🛠️ Skills
+
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Machine Learning
+- Data Analysis
+- Git & GitHub
+
+📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
+
+📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/pratik-nikam-353355407
+- Email: pratiknikam564@gmail.com
+  
+⚡ Fun Fact
+
+I enjoy transforming raw data into meaningful insights and building practical solutions using technology.
